@@ -1,0 +1,14 @@
+{
+  "name": "just-theme",
+  "displayName": "Just",
+  "version": "1.0.0",
+  "publisher": "just",
+  "engines": { "vscode": "^1.0.0" },
+  "contributes": {
+    "themes": [{
+      "label": "Just",
+      "uiTheme": "vs-dark",
+      "path": "./just-theme.json"
+    }]
+  }
+}
